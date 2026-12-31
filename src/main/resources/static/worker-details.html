@@ -1,0 +1,258 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Profile | RepairFlow</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="page-shell">
+
+    <header class="site-navbar">
+        <div class="container navbar-inner">
+            <a href="index.html" class="brand">
+                <img src="img/app_logo.png" alt="RepairFlow">
+                <span>RepairFlow</span>
+            </a>
+
+            <nav class="navbar-links">
+                <a href="index.html">Home</a>
+                <a href="workers.html">Find Professionals</a>
+            </nav>
+
+            <div class="navbar-actions">
+                <a href="login.html" class="btn btn-secondary" data-auth="guest">Sign In</a>
+                <a href="register.html" class="btn btn-primary" data-auth="guest">Get Started</a>
+
+                <a href="customer-dashboard.html"
+                   class="btn btn-secondary hidden"
+                   data-auth="user"
+                   data-dashboard-link>
+                    Dashboard
+                </a>
+
+                <button class="btn btn-primary hidden"
+                        data-auth="user"
+                        data-logout>
+                    Logout
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container page-main worker-details-page">
+
+        <a href="workers.html" class="back-link">
+            ← Back to professionals
+        </a>
+
+        <div id="profileLoading" class="loading-state">
+            <div class="spinner"></div>
+            Loading professional profile...
+        </div>
+
+        <div id="profileMessage"
+             class="alert alert-error hidden"
+             role="status">
+        </div>
+
+        <section id="workerProfile" class="hidden">
+
+            <div class="worker-profile-card">
+
+                <div class="worker-profile-top">
+
+                    <div class="worker-profile-avatar" id="profileAvatar">
+                        P
+                    </div>
+
+                    <div class="worker-profile-info">
+
+                        <span class="badge badge-orange" id="profileCategory">
+                            Service
+                        </span>
+
+                        <h1 id="profileName">
+                            Professional Name
+                        </h1>
+
+                        <p id="profileLocation">
+                            Location
+                        </p>
+
+                        <p id="profileExperience">
+                            Experience details
+                        </p>
+
+                    </div>
+                </div>
+
+                <div class="worker-profile-stats">
+
+                    <div>
+                        <strong id="profileRating">New</strong>
+                        <span>Rating</span>
+                    </div>
+
+                    <div>
+                        <strong id="profilePrice">Contact</strong>
+                        <span>Starting price</span>
+                    </div>
+
+                    <div>
+                        <strong id="profileAvailability">Check</strong>
+                        <span>Availability</span>
+                    </div>
+
+                </div>
+
+                <div class="worker-profile-description">
+
+                    <h2>About this professional</h2>
+
+                    <p id="profileDescription">
+                        Professional service provider.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="worker-booking-panel">
+
+                <h2>Request a booking</h2>
+
+                <p>
+                    Share your requirements. The professional can respond to your request.
+                </p>
+
+                <form id="bookingForm">
+
+                    <div class="form-group">
+
+                        <label for="bookingService">
+                            Service required
+                        </label>
+
+                        <input
+                                class="form-control"
+                                id="bookingService"
+                                type="text"
+                                placeholder="e.g. Tap repair"
+                                required
+                        >
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="bookingDate">
+                            Preferred date
+                        </label>
+
+                        <input
+                                class="form-control"
+                                id="bookingDate"
+                                type="date"
+                                required
+                        >
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="bookingTime">
+                            Preferred time
+                        </label>
+
+                        <input
+                                class="form-control"
+                                id="bookingTime"
+                                type="time"
+                                required
+                        >
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="bookingAddress">
+                            Service address
+                        </label>
+
+                        <textarea
+                                class="form-control"
+                                id="bookingAddress"
+                                rows="3"
+                                placeholder="Enter your complete address"
+                                required
+                        ></textarea>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="bookingDescription">
+                            Additional details
+                        </label>
+
+                        <textarea
+                                class="form-control"
+                                id="bookingDescription"
+                                rows="3"
+                                placeholder="Describe the work you need"
+                                required
+                        ></textarea>
+
+                    </div>
+
+                    <button
+                            type="submit"
+                            class="btn btn-primary btn-large btn-block"
+                            id="bookingButton"
+                    >
+                        Send Booking Request →
+                    </button>
+
+                    <div
+                            id="bookingMessage"
+                            class="auth-message"
+                            role="status"
+                    ></div>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+
+        <div class="container footer-inner">
+
+            <a href="index.html" class="brand">
+                <img src="img/app_logo.png" alt="">
+                <span>RepairFlow</span>
+            </a>
+
+            <p>Making home services simpler.</p>
+
+            <span>© 2026 RepairFlow</span>
+
+        </div>
+
+    </footer>
+
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/common.js"></script>
+<script src="js/worker-details.js"></script>
+
+</body>
+</html>

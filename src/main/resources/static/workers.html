@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Professionals | RepairFlow</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="page-shell">
+
+    <header class="site-navbar">
+        <div class="container navbar-inner">
+            <a href="index.html" class="brand">
+                <img src="img/app_logo.png" alt="RepairFlow">
+                <span>RepairFlow</span>
+            </a>
+
+            <nav class="navbar-links">
+                <a href="index.html" data-nav-link>Home</a>
+                <a href="workers.html" data-nav-link>Find Professionals</a>
+                <a href="customer-dashboard.html" data-auth="user" data-dashboard-link>Dashboard</a>
+            </nav>
+
+            <div class="navbar-actions">
+                <a href="login.html" class="btn btn-secondary" data-auth="guest">Sign In</a>
+                <a href="register.html" class="btn btn-primary" data-auth="guest">Get Started</a>
+                <button class="btn btn-primary hidden" data-auth="user" data-logout>Logout</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="page-main">
+
+        <section class="workers-hero">
+            <div class="container">
+                <span class="eyebrow">OUR PROFESSIONAL NETWORK</span>
+                <h1>Find the right person<br>for the <span>right job.</span></h1>
+                <p>Discover skilled professionals for repairs, maintenance and home improvements.</p>
+
+                <div class="workers-search-wrap">
+                    <div class="search-box">
+                        <input type="search" id="workerSearch"
+                               placeholder="Try Plumbing, Electrical, Painting..."
+                               autocomplete="off" aria-label="Search services">
+
+                        <button type="button" class="btn btn-primary" id="searchWorkersBtn">
+                            Search Professionals →
+                        </button>
+                    </div>
+
+                    <div id="searchSuggestions" class="search-suggestions hidden"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="workers-content">
+            <div class="container">
+
+                <div class="workers-content-heading">
+                    <div>
+                        <span class="eyebrow">EXPLORE SERVICES</span>
+                        <h2>Available professionals</h2>
+                        <p>Choose a category or search for the service you need.</p>
+                    </div>
+
+                    <span id="workerCount" class="badge badge-orange">Loading...</span>
+                </div>
+
+                <div class="workers-filter-row">
+                    <select id="categoryFilter" aria-label="Filter by service">
+                        <option value="">All Services</option>
+                    </select>
+
+                    <button type="button" class="chip active" data-category="">
+                        All
+                    </button>
+                    <button type="button" class="chip" data-category="Plumbing">
+                        🔧 Plumbing
+                    </button>
+                    <button type="button" class="chip" data-category="Electrical">
+                        ⚡ Electrical
+                    </button>
+                    <button type="button" class="chip" data-category="Carpentry">
+                        🪚 Carpentry
+                    </button>
+                    <button type="button" class="chip" data-category="Painting">
+                        🎨 Painting
+                    </button>
+                    <button type="button" class="chip" data-category="AC Repair">
+                        ❄️ AC Repair
+                    </button>
+                    <button type="button" class="chip" data-category="Cleaning">
+                        🧹 Cleaning
+                    </button>
+                </div>
+
+                <div id="workersLoading" class="loading-state">
+                    <div class="spinner"></div>
+                    Finding professionals...
+                </div>
+
+                <div id="workersContainer" class="worker-results-grid"></div>
+
+                <div id="workersMessage" class="alert hidden" role="status" aria-live="polite"></div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <a href="index.html" class="brand">
+                <img src="img/app_logo.png" alt="">
+                <span>RepairFlow</span>
+            </a>
+            <p>Making home services simpler.</p>
+            <span>© 2026 RepairFlow</span>
+        </div>
+    </footer>
+
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/common.js"></script>
+<script src="js/workers.js"></script>
+</body>
+</html>

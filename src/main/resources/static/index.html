@@ -1,0 +1,250 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#F8F6F2">
+    <title>RepairFlow | Home Services, Simplified</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="page-shell">
+
+    <!-- NAVBAR -->
+    <header class="site-navbar">
+        <div class="container navbar-inner">
+
+            <a href="index.html" class="brand">
+                <img src="img/app_logo.png" alt="RepairFlow logo">
+                <span>RepairFlow</span>
+            </a>
+
+            <nav class="navbar-links">
+                <a href="index.html" data-nav-link>Home</a>
+                <a href="workers.html" data-nav-link>Find Professionals</a>
+            </nav>
+
+            <div class="navbar-actions">
+
+                <a href="login.html"
+                   class="btn btn-secondary"
+                   data-auth="guest">
+                    Sign In
+                </a>
+
+                <a href="register.html"
+                   class="btn btn-primary"
+                   data-auth="guest">
+                    Get Started
+                </a>
+
+                <a href="customer-dashboard.html"
+                   class="btn btn-secondary hidden"
+                   data-auth="user"
+                   data-dashboard-link>
+                    Dashboard
+                </a>
+
+                <button class="btn btn-primary hidden"
+                        data-auth="user"
+                        data-logout>
+                    Logout
+                </button>
+
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="page-main">
+
+        <!-- HERO SECTION -->
+        <section class="home-hero">
+
+            <div class="container" style="display:contents">
+
+                <div class="home-hero-copy container">
+
+                    <span class="eyebrow">
+                        YOUR HOME. OUR PROFESSIONALS.
+                    </span>
+
+                    <h1>
+                        Home services,<br>
+                        made <span>simple.</span>
+                    </h1>
+
+                    <p>
+                        Find trusted professionals for repairs, maintenance
+                        and improvements. Book the right help without the hassle.
+                    </p>
+
+                    <div class="hero-actions">
+
+                        <a href="workers.html"
+                           class="btn btn-primary btn-large">
+                            Find a Professional →
+                        </a>
+
+                        <a href="register.html"
+                           class="btn btn-secondary btn-large">
+                            Join as a Worker
+                        </a>
+
+                    </div>
+                </div>
+
+                <div class="hero-visual container">
+
+                    <div class="hero-floating-card hero-floating-one">
+                        ✓ Skilled professionals
+                    </div>
+
+                    <div class="hero-visual-main">
+                        <div class="hero-visual-icon">🛠️</div>
+                        <h3>Your home, in good hands.</h3>
+                        <p>Find help. Book easily. Get it done.</p>
+                    </div>
+
+                    <div class="hero-floating-card hero-floating-two">
+                        ★ Simple service booking
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SERVICES SECTION -->
+        <section class="home-section container">
+
+            <div class="home-section-heading">
+
+                <div>
+                    <span class="eyebrow">WHAT DO YOU NEED?</span>
+                    <h2>Explore home services</h2>
+                    <p>Choose a category to find the right professional.</p>
+                </div>
+
+                <a href="workers.html"
+                   class="btn btn-secondary btn-small">
+                    View all →
+                </a>
+
+            </div>
+
+            <div class="service-grid">
+
+                <a class="service-tile" href="workers.html?category=Plumbing">
+                    <span>🔧</span>
+                    <strong>Plumbing</strong>
+                </a>
+
+                <a class="service-tile" href="workers.html?category=Electrical">
+                    <span>⚡</span>
+                    <strong>Electrical</strong>
+                </a>
+
+                <a class="service-tile" href="workers.html?category=Carpentry">
+                    <span>🪚</span>
+                    <strong>Carpentry</strong>
+                </a>
+
+                <a class="service-tile" href="workers.html?category=Painting">
+                    <span>🎨</span>
+                    <strong>Painting</strong>
+                </a>
+
+                <a class="service-tile" href="workers.html?category=AC%20Repair">
+                    <span>❄️</span>
+                    <strong>AC Repair</strong>
+                </a>
+
+                <a class="service-tile" href="workers.html?category=Cleaning">
+                    <span>🧹</span>
+                    <strong>Cleaning</strong>
+                </a>
+
+            </div>
+        </section>
+
+        <!-- HOW IT WORKS -->
+        <section class="home-section container">
+
+            <div class="home-section-heading">
+                <div>
+                    <span class="eyebrow">HOW IT WORKS</span>
+                    <h2>Three simple steps</h2>
+                </div>
+            </div>
+
+            <div class="home-steps">
+
+                <article class="home-step">
+                    <div class="home-step-number">01</div>
+                    <h3>Choose a service</h3>
+                    <p>Search for the home service you need.</p>
+                </article>
+
+                <article class="home-step">
+                    <div class="home-step-number">02</div>
+                    <h3>Find your professional</h3>
+                    <p>Explore worker profiles and their services.</p>
+                </article>
+
+                <article class="home-step">
+                    <div class="home-step-number">03</div>
+                    <h3>Book with confidence</h3>
+                    <p>Send a booking request and track its status.</p>
+                </article>
+
+            </div>
+
+            <div class="home-cta">
+
+                <div>
+                    <h2>Are you a skilled professional?</h2>
+                    <p>Join RepairFlow and connect with customers.</p>
+                </div>
+
+                <a href="register.html?role=WORKER"
+                   class="btn btn-primary">
+                    Join as a Worker →
+                </a>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="container footer-inner">
+
+            <a href="index.html" class="brand">
+                <img src="img/app_logo.png" alt="RepairFlow logo">
+                <span>RepairFlow</span>
+            </a>
+
+            <p>
+                Making home services simpler, one connection at a time.
+            </p>
+
+            <span>© 2026 RepairFlow</span>
+
+        </div>
+
+    </footer>
+
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/common.js"></script>
+
+</body>
+</html>

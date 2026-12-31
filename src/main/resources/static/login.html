@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In | RepairFlow</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-page">
+
+<aside class="auth-visual">
+    <a href="index.html" class="brand">
+        <img src="img/app_logo.png" alt="RepairFlow">
+        <span>RepairFlow</span>
+    </a>
+
+    <div class="auth-visual-content">
+        <span class="eyebrow">WELCOME BACK</span>
+        <h1>Your home services,<br><span>all in one place.</span></h1>
+        <p>Sign in to manage your bookings, discover professionals or handle your service requests.</p>
+
+        <div class="auth-benefit"><span>✓</span> Easy service discovery</div>
+        <div class="auth-benefit"><span>✓</span> Simple booking management</div>
+        <div class="auth-benefit"><span>✓</span> One account for your RepairFlow journey</div>
+    </div>
+
+    <div class="auth-visual-footer">© 2026 RepairFlow. All rights reserved.</div>
+</aside>
+
+<main class="auth-form-section">
+    <div class="auth-form-container">
+
+        <a href="index.html" class="brand" style="margin-bottom:30px">
+            <img src="img/app_logo.png" alt="">
+            <span>RepairFlow</span>
+        </a>
+
+        <span class="eyebrow">YOUR ACCOUNT</span>
+        <h2>Welcome back</h2>
+        <p class="auth-subtitle">Enter your details to sign in to RepairFlow.</p>
+
+        <form id="loginForm">
+            <div class="form-group">
+                <label for="email">Email address</label>
+                <input class="form-control" type="email" id="email" name="email"
+                       placeholder="you@example.com" autocomplete="email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input class="form-control" type="password" id="password" name="password"
+                       placeholder="Enter your password" autocomplete="current-password" required>
+            </div>
+
+            <div class="auth-form-options">
+                <label><input type="checkbox" id="rememberMe" checked> Remember me</label>
+                <span>Secure sign in</span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-large btn-block" id="loginButton">
+                Sign In →
+            </button>
+
+            <div id="loginMessage" class="auth-message" role="status" aria-live="polite"></div>
+        </form>
+
+        <p class="auth-switch">
+            Don't have an account? <a href="register.html">Create one</a>
+        </p>
+
+        <p class="auth-switch"><a href="index.html">← Back to home</a></p>
+    </div>
+</main>
+
+<script src="js/config.js"></script>
+<script src="js/common.js"></script>
+<script src="js/auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,153 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Services | RepairFlow</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="page-shell">
+
+    <header class="site-navbar">
+        <div class="container navbar-inner">
+            <a href="index.html" class="brand">
+                <img src="img/app_logo.png" alt="RepairFlow">
+                <span>RepairFlow</span>
+            </a>
+
+            <nav class="navbar-links">
+                <a href="worker-dashboard.html">Dashboard</a>
+                <a href="worker-bookings.html">Bookings</a>
+                <a href="worker-offerings.html" data-nav-link>My Services</a>
+                <a href="worker-availability.html">Availability</a>
+            </nav>
+
+            <div class="navbar-actions">
+                <span data-user-name></span>
+                <button class="btn btn-secondary" data-logout>Logout</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container page-main dashboard-page">
+
+        <section class="dashboard-welcome">
+            <div>
+                <span class="eyebrow">YOUR PROFESSIONAL PROFILE</span>
+                <h1>My services</h1>
+                <p>Add and manage the services you offer to customers.</p>
+            </div>
+
+            <a href="worker-dashboard.html" class="btn btn-secondary">
+                ← Dashboard
+            </a>
+        </section>
+
+        <section class="offering-layout">
+
+            <div class="dashboard-section">
+                <div class="section-header">
+                    <div>
+                        <h2 id="offeringFormTitle">Add a service</h2>
+                        <p class="text-muted">Enter the service details and pricing.</p>
+                    </div>
+                </div>
+
+                <form id="offeringForm">
+
+                    <input type="hidden" id="offeringId">
+
+                    <div class="form-group">
+                        <label for="offeringCategory">Service category</label>
+                        <select class="form-control" id="offeringCategory" required>
+                            <option value="">Select category</option>
+                            <option value="Plumbing">Plumbing</option>
+                            <option value="Electrical">Electrical</option>
+                            <option value="Carpentry">Carpentry</option>
+                            <option value="Painting">Painting</option>
+                            <option value="AC Repair">AC Repair</option>
+                            <option value="Cleaning">Cleaning</option>
+                            <option value="Appliance Repair">Appliance Repair</option>
+                            <option value="Pest Control">Pest Control</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="offeringName">Service name</label>
+                        <input class="form-control" id="offeringName"
+                               type="text" placeholder="e.g. Tap installation"
+                               required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="offeringDescription">Description</label>
+                        <textarea class="form-control" id="offeringDescription"
+                                  rows="3" placeholder="Describe the service you provide"></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="offeringPrice">Starting price (₹)</label>
+                        <input class="form-control" id="offeringPrice"
+                               type="number" min="1" step="1"
+                               placeholder="e.g. 500" required>
+                    </div>
+
+                    <div class="flex gap-10">
+                        <button type="submit" class="btn btn-primary" id="saveOfferingButton">
+                            Save Service
+                        </button>
+
+                        <button type="button" class="btn btn-secondary hidden"
+                                id="cancelOfferingEdit">
+                            Cancel Edit
+                        </button>
+                    </div>
+
+                    <div id="offeringFormMessage" class="auth-message" role="status"></div>
+                </form>
+            </div>
+
+            <div class="dashboard-section">
+                <div class="section-header">
+                    <div>
+                        <h2>Your listed services</h2>
+                        <p class="text-muted">Services visible in your professional profile.</p>
+                    </div>
+                </div>
+
+                <div id="offeringsLoading" class="loading-state">
+                    <div class="spinner"></div>
+                    Loading your services...
+                </div>
+
+                <div id="offeringsList" class="offerings-list"></div>
+
+                <div id="offeringsMessage" class="alert hidden" role="status"></div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <a href="index.html" class="brand">
+                <img src="img/app_logo.png" alt="">
+                <span>RepairFlow</span>
+            </a>
+            <p>Build your professional profile.</p>
+            <span>© 2026 RepairFlow</span>
+        </div>
+    </footer>
+
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/common.js"></script>
+<script src="js/worker-offerings.js"></script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Bookings | RepairFlow</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="page-shell">
+
+    <header class="site-navbar">
+        <div class="container navbar-inner">
+            <a href="index.html" class="brand">
+                <img src="img/app_logo.png" alt="RepairFlow">
+                <span>RepairFlow</span>
+            </a>
+
+            <nav class="navbar-links">
+                <a href="worker-dashboard.html">Dashboard</a>
+                <a href="worker-bookings.html" data-nav-link>Bookings</a>
+                <a href="worker-offerings.html" data-nav-link>My Services</a>
+                <a href="worker-availability.html" data-nav-link>Availability</a>
+            </nav>
+
+            <div class="navbar-actions">
+                <span data-user-name></span>
+                <button class="btn btn-secondary" data-logout>Logout</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container page-main dashboard-page">
+
+        <section class="dashboard-welcome">
+            <div>
+                <span class="eyebrow">WORK MANAGEMENT</span>
+                <h1>Booking requests</h1>
+                <p>Review customer requests and manage your bookings.</p>
+            </div>
+
+            <a href="worker-dashboard.html" class="btn btn-secondary">
+                ← Dashboard
+            </a>
+        </section>
+
+        <div class="booking-filter-tabs">
+            <button class="chip active" type="button" data-status="ALL">All</button>
+            <button class="chip" type="button" data-status="PENDING">Pending</button>
+            <button class="chip" type="button" data-status="ACCEPTED">Accepted</button>
+            <button class="chip" type="button" data-status="COMPLETED">Completed</button>
+            <button class="chip" type="button" data-status="REJECTED">Rejected</button>
+        </div>
+
+        <div id="workerBookingsLoading" class="loading-state">
+            <div class="spinner"></div>
+            Loading booking requests...
+        </div>
+
+        <div id="workerBookingsList" class="customer-bookings-list"></div>
+
+        <div id="workerBookingsMessage" class="alert hidden" role="status"></div>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <a href="index.html" class="brand">
+                <img src="img/app_logo.png" alt="">
+                <span>RepairFlow</span>
+            </a>
+            <p>Manage your work with RepairFlow.</p>
+            <span>© 2026 RepairFlow</span>
+        </div>
+    </footer>
+
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/common.js"></script>
+<script src="js/worker-bookings.js"></script>
+</body>
+</html>

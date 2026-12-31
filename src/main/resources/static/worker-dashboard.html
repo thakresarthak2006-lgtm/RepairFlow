@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Worker Dashboard | RepairFlow</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="page-shell">
+
+    <header class="site-navbar">
+        <div class="container navbar-inner">
+            <a href="index.html" class="brand">
+                <img src="img/app_logo.png" alt="RepairFlow">
+                <span>RepairFlow</span>
+            </a>
+
+            <nav class="navbar-links">
+                <a href="worker-dashboard.html" data-nav-link>Dashboard</a>
+                <a href="worker-bookings.html" data-nav-link>Bookings</a>
+                <a href="worker-offerings.html" data-nav-link>My Services</a>
+                <a href="worker-availability.html" data-nav-link>Availability</a>
+            </nav>
+
+            <div class="navbar-actions">
+                <span data-user-name></span>
+                <button class="btn btn-secondary" data-logout>Logout</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container page-main dashboard-page">
+
+        <section class="dashboard-welcome">
+            <div>
+                <span class="eyebrow">WORKER SPACE</span>
+                <h1>Hello, <span id="workerName">Professional</span>!</h1>
+                <p>Manage your services, booking requests and work activity.</p>
+            </div>
+
+            <a href="worker-bookings.html" class="btn btn-primary">
+                View Booking Requests →
+            </a>
+        </section>
+
+        <section class="stats-grid">
+            <article class="stat-card">
+                <span>Total Bookings</span>
+                <strong id="totalWorkerBookings">0</strong>
+            </article>
+
+            <article class="stat-card">
+                <span>Pending Requests</span>
+                <strong id="pendingWorkerBookings">0</strong>
+            </article>
+
+            <article class="stat-card">
+                <span>Accepted</span>
+                <strong id="acceptedWorkerBookings">0</strong>
+            </article>
+
+            <article class="stat-card">
+                <span>Completed</span>
+                <strong id="completedWorkerBookings">0</strong>
+            </article>
+        </section>
+
+        <section class="dashboard-section">
+            <div class="section-header">
+                <div>
+                    <h2>Quick actions</h2>
+                    <p class="text-muted">Manage your professional account.</p>
+                </div>
+            </div>
+
+            <div class="quick-actions-grid">
+                <a href="worker-bookings.html" class="quick-action">
+                    <div class="quick-action-icon">📋</div>
+                    <strong>Manage Bookings</strong>
+                    <span>Accept or reject requests</span>
+                </a>
+
+                <a href="worker-offerings.html" class="quick-action">
+                    <div class="quick-action-icon">🛠️</div>
+                    <strong>Manage Services</strong>
+                    <span>Add services and prices</span>
+                </a>
+
+                <a href="worker-availability.html" class="quick-action">
+                    <div class="quick-action-icon">📅</div>
+                    <strong>Availability</strong>
+                    <span>Manage your schedule</span>
+                </a>
+            </div>
+        </section>
+
+        <section class="dashboard-section">
+            <div class="section-header">
+                <div>
+                    <h2>Recent booking requests</h2>
+                    <p class="text-muted">Your latest customer requests.</p>
+                </div>
+                <a href="worker-bookings.html" class="btn btn-secondary btn-small">
+                    View all →
+                </a>
+            </div>
+
+            <div id="workerDashboardLoading" class="loading-state">
+                <div class="spinner"></div>
+                Loading dashboard...
+            </div>
+
+            <div id="recentWorkerBookings" class="customer-bookings-list"></div>
+
+            <div id="workerDashboardMessage" class="alert hidden" role="status"></div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <a href="index.html" class="brand">
+                <img src="img/app_logo.png" alt="">
+                <span>RepairFlow</span>
+            </a>
+            <p>Your professional workspace.</p>
+            <span>© 2026 RepairFlow</span>
+        </div>
+    </footer>
+
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/common.js"></script>
+<script src="js/worker-dashboard.js"></script>
+</body>
+</html>

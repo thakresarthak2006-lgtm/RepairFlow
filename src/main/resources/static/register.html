@@ -1,0 +1,152 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account | RepairFlow</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="auth-page">
+
+<aside class="auth-visual">
+    <a href="index.html" class="brand">
+        <img src="img/app_logo.png" alt="RepairFlow">
+        <span>RepairFlow</span>
+    </a>
+
+    <div class="auth-visual-content">
+        <span class="eyebrow">GET STARTED WITH REPAIRFLOW</span>
+        <h1>Good help is<br><span>closer than you think.</span></h1>
+        <p>Create an account to find skilled professionals or offer your services to customers.</p>
+
+        <div class="auth-benefit"><span>✓</span> One simple account</div>
+        <div class="auth-benefit"><span>✓</span> Choose your account type</div>
+        <div class="auth-benefit"><span>✓</span> Manage everything in one place</div>
+    </div>
+
+    <div class="auth-visual-footer">© 2026 RepairFlow. All rights reserved.</div>
+</aside>
+
+<main class="auth-form-section">
+    <div class="auth-form-container">
+
+        <a href="index.html" class="brand" style="margin-bottom:22px">
+            <img src="img/app_logo.png" alt="">
+            <span>RepairFlow</span>
+        </a>
+
+        <span class="eyebrow">CREATE YOUR ACCOUNT</span>
+        <h2>Join RepairFlow</h2>
+        <p class="auth-subtitle">First, tell us how you want to use RepairFlow.</p>
+
+        <form id="registerForm">
+
+            <!-- ACCOUNT TYPE -->
+            <div class="role-grid">
+                <label class="role-card">
+                    <input type="radio" name="role" value="CUSTOMER" required>
+                    <span class="role-icon">🏠</span>
+                    <span class="role-name">I'm a Customer</span>
+                    <span class="role-description">I want to find and book professionals.</span>
+                </label>
+
+                <label class="role-card">
+                    <input type="radio" name="role" value="WORKER" required>
+                    <span class="role-icon">🛠️</span>
+                    <span class="role-name">I'm a Worker</span>
+                    <span class="role-description">I want to offer services and receive requests.</span>
+                </label>
+            </div>
+
+            <!-- COMMON DETAILS -->
+            <div class="form-group">
+                <label for="fullName">Full Name</label>
+                <input class="form-control" id="fullName" name="fullName"
+                       type="text" placeholder="Enter your full name"
+                       autocomplete="name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="mobileNumber">Mobile Number</label>
+                <input class="form-control" id="mobileNumber" name="mobileNumber"
+                       type="tel" placeholder="Enter your 10-digit mobile number"
+                       autocomplete="tel" maxlength="10" required>
+            </div>
+
+            <div class="form-group">
+                <label for="registerEmail">Email Address</label>
+                <input class="form-control" id="registerEmail" name="email"
+                       type="email" placeholder="you@example.com"
+                       autocomplete="email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="registerPassword">Password</label>
+                <input class="form-control" id="registerPassword" name="password"
+                       type="password" placeholder="Create a password"
+                       autocomplete="new-password" minlength="8" required>
+            </div>
+
+            <!-- WORKER-ONLY DETAILS -->
+            <div id="workerFields" hidden>
+
+                <div class="form-group">
+                    <label for="experienceYears">Professional Experience (Years)</label>
+                    <input class="form-control" id="experienceYears"
+                           name="experienceYears" type="number"
+                           min="0" max="60" step="1"
+                           placeholder="Example: 3">
+                </div>
+
+                <div class="form-group">
+                    <label for="state">State</label>
+                    <input class="form-control" id="state" name="state"
+                           type="text" placeholder="Enter your state">
+                </div>
+
+                <div class="form-group">
+                    <label for="district">District</label>
+                    <input class="form-control" id="district" name="district"
+                           type="text" placeholder="Enter your district">
+                </div>
+
+                <div class="form-group">
+                    <label for="bio">About Your Work</label>
+                    <textarea class="form-control" id="bio" name="bio"
+                              rows="4"
+                              placeholder="Describe your skills and the work you do."></textarea>
+                </div>
+
+                <p class="auth-subtitle">
+                    You can add your individual services and charges later from your Worker Dashboard.
+                </p>
+            </div>
+
+            <button type="submit"
+                    class="btn btn-primary btn-large btn-block"
+                    id="registerButton">
+                Create Account →
+            </button>
+
+            <div id="registerMessage"
+                 class="auth-message"
+                 role="status"
+                 aria-live="polite"></div>
+
+        </form>
+
+        <p class="auth-switch">
+            Already have an account? <a href="login.html">Sign in</a>
+        </p>
+
+    </div>
+</main>
+
+<script src="js/config.js"></script>
+<script src="js/common.js"></script>
+<script src="js/auth.js"></script>
+
+</body>
+</html>

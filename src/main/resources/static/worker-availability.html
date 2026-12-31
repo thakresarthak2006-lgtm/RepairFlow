@@ -1,0 +1,239 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Availability | RepairFlow</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+
+<body>
+
+<header class="site-navbar">
+    <div class="container navbar-inner">
+        <a href="worker-dashboard.html" class="brand">
+            <img src="img/app_logo.png" alt="RepairFlow Logo">
+            <span>RepairFlow</span>
+        </a>
+
+        <nav class="navbar-links">
+            <a href="worker-dashboard.html" data-nav-link>Dashboard</a>
+            <a href="worker-bookings.html" data-nav-link>Bookings</a>
+            <a href="worker-offerings.html" data-nav-link>My Services</a>
+            <a href="worker-availability.html" data-nav-link>Availability</a>
+        </nav>
+
+        <div class="navbar-actions">
+            <span data-user-name></span>
+            <button class="btn btn-ghost btn-small" data-logout>Logout</button>
+        </div>
+    </div>
+</header>
+
+<main class="page-shell availability-page">
+    <div class="container">
+
+        <div class="page-heading">
+            <div>
+                <p class="eyebrow">WORKER SETTINGS</p>
+                <h1>Manage Your Availability</h1>
+                <p class="text-muted">
+                    Choose when customers can request your services.
+                </p>
+            </div>
+            <a href="worker-dashboard.html" class="btn btn-secondary">
+                Back to Dashboard
+            </a>
+        </div>
+
+        <div id="availabilityLoading" class="loading-state">
+            Loading your availability...
+        </div>
+
+        <form id="availabilityForm" class="availability-layout hidden">
+
+            <section class="card availability-main-card">
+
+                <div class="availability-status-row">
+                    <div>
+                        <h2 class="card-title">Accept New Bookings</h2>
+                        <p class="card-description">
+                            Turn this off whenever you are not accepting new work.
+                        </p>
+                    </div>
+
+                    <label class="availability-switch">
+                        <input type="checkbox" id="availabilityToggle" checked>
+                        <span class="availability-slider"></span>
+                    </label>
+                </div>
+
+                <div class="availability-status-note" id="availabilityStatusText">
+                    You are currently accepting booking requests.
+                </div>
+
+                <div class="divider-line"></div>
+
+                <div class="section-header">
+                    <div>
+                        <h2 class="card-title">Weekly Schedule</h2>
+                        <p class="card-description">
+                            Set the hours when you are available each day.
+                        </p>
+                    </div>
+                </div>
+
+                <div id="availabilityRows" class="availability-rows">
+
+                    <div class="availability-day-row" data-day="MONDAY">
+                        <div class="availability-day-info">
+                            <label class="availability-day-toggle">
+                                <input type="checkbox" class="day-enabled" checked>
+                                <span>Monday</span>
+                            </label>
+                        </div>
+                        <div class="availability-time-fields">
+                            <input type="time" class="day-start form-control" value="09:00">
+                            <span>to</span>
+                            <input type="time" class="day-end form-control" value="18:00">
+                        </div>
+                    </div>
+
+                    <div class="availability-day-row" data-day="TUESDAY">
+                        <div class="availability-day-info">
+                            <label class="availability-day-toggle">
+                                <input type="checkbox" class="day-enabled" checked>
+                                <span>Tuesday</span>
+                            </label>
+                        </div>
+                        <div class="availability-time-fields">
+                            <input type="time" class="day-start form-control" value="09:00">
+                            <span>to</span>
+                            <input type="time" class="day-end form-control" value="18:00">
+                        </div>
+                    </div>
+
+                    <div class="availability-day-row" data-day="WEDNESDAY">
+                        <div class="availability-day-info">
+                            <label class="availability-day-toggle">
+                                <input type="checkbox" class="day-enabled" checked>
+                                <span>Wednesday</span>
+                            </label>
+                        </div>
+                        <div class="availability-time-fields">
+                            <input type="time" class="day-start form-control" value="09:00">
+                            <span>to</span>
+                            <input type="time" class="day-end form-control" value="18:00">
+                        </div>
+                    </div>
+
+                    <div class="availability-day-row" data-day="THURSDAY">
+                        <div class="availability-day-info">
+                            <label class="availability-day-toggle">
+                                <input type="checkbox" class="day-enabled" checked>
+                                <span>Thursday</span>
+                            </label>
+                        </div>
+                        <div class="availability-time-fields">
+                            <input type="time" class="day-start form-control" value="09:00">
+                            <span>to</span>
+                            <input type="time" class="day-end form-control" value="18:00">
+                        </div>
+                    </div>
+
+                    <div class="availability-day-row" data-day="FRIDAY">
+                        <div class="availability-day-info">
+                            <label class="availability-day-toggle">
+                                <input type="checkbox" class="day-enabled" checked>
+                                <span>Friday</span>
+                            </label>
+                        </div>
+                        <div class="availability-time-fields">
+                            <input type="time" class="day-start form-control" value="09:00">
+                            <span>to</span>
+                            <input type="time" class="day-end form-control" value="18:00">
+                        </div>
+                    </div>
+
+                    <div class="availability-day-row" data-day="SATURDAY">
+                        <div class="availability-day-info">
+                            <label class="availability-day-toggle">
+                                <input type="checkbox" class="day-enabled" checked>
+                                <span>Saturday</span>
+                            </label>
+                        </div>
+                        <div class="availability-time-fields">
+                            <input type="time" class="day-start form-control" value="09:00">
+                            <span>to</span>
+                            <input type="time" class="day-end form-control" value="18:00">
+                        </div>
+                    </div>
+
+                    <div class="availability-day-row" data-day="SUNDAY">
+                        <div class="availability-day-info">
+                            <label class="availability-day-toggle">
+                                <input type="checkbox" class="day-enabled">
+                                <span>Sunday</span>
+                            </label>
+                        </div>
+                        <div class="availability-time-fields">
+                            <input type="time" class="day-start form-control" value="09:00" disabled>
+                            <span>to</span>
+                            <input type="time" class="day-end form-control" value="18:00" disabled>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div id="availabilityMessage" class="availability-message hidden"></div>
+
+                <div class="availability-footer">
+                    <p class="text-muted">
+                        Changes will apply after you save your schedule.
+                    </p>
+                    <button type="submit" id="saveAvailabilityButton"
+                            class="btn btn-primary btn-large">
+                        Save Availability
+                    </button>
+                </div>
+
+            </section>
+
+            <aside class="card availability-help-card">
+                <div class="availability-help-icon">🗓️</div>
+                <h3>Keep your schedule updated</h3>
+                <p>
+                    Customers can use your availability to decide when to
+                    request your services.
+                </p>
+
+                <div class="availability-tip">
+                    <strong>Quick tip</strong>
+                    <p>
+                        If you are taking a break or are fully booked,
+                        switch off booking requests.
+                    </p>
+                </div>
+            </aside>
+
+        </form>
+    </div>
+</main>
+
+<footer class="site-footer">
+    <div class="container footer-inner">
+        <p>© 2026 RepairFlow. Home services, simplified.</p>
+    </div>
+</footer>
+
+<script src="js/config.js"></script>
+<script src="js/common.js"></script>
+<script src="js/worker-availability.js"></script>
+
+</body>
+</html>
